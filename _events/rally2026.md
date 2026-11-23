@@ -72,7 +72,7 @@ The following sites have signed up to host a Rally Room. Details for each room (
 
 ## How to apply
 
-The <a href="https://docs.google.com/forms/d/1KZgV9BmCQiFieGkorWnvCNWMoyuz-FSELj9YmTKGAtw/viewform">participant sign-up form</a> is open. The deadline and the decision date will be posted here.
+The <a href="https://docs.google.com/forms/d/1KZgV9BmCQiFieGkorWnvCNWMoyuz-FSELj9YmTKGAtw/viewform">participant sign-up form</a> is open. The deadline and the decision date will be posted here. See the <a href="{{ '/events/rally2026/resources/' | relative_url }}">resources page</a> for setup steps and useful links.
 
 Which data products are in bounds, and under what rules, will be posted once the mission sets the public products for the week. The mission sets those rules. A Rally does not grant data rights.
 
@@ -80,7 +80,7 @@ Everyone at the meeting, including organizers, follows the [code of conduct]({{ 
 
 ## What the days are for
 
-Bring a question, a plot you want to try, or a skill you are willing to lend. You do not need a finished project, or to be the Roman expert in your department. How a Rally runs is on the [about page]({{ '/about/' | relative_url }}).
+Bring a question, a plot you want to try, or a skill you are willing to lend. You do not need a finished project, or to be the Roman expert in your department. How a Rally runs is on the [about page]({{ '/about/' | relative_url }}). The [draft schedule]({{ '/events/rally2026/schedule/' | relative_url }}) has times in four time zones.
 
 ## Potential list of projects/topics
 
