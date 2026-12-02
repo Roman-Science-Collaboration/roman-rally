@@ -11,14 +11,14 @@ permalink: /events/rally2026/schedule/
   <p class="lede">A draft of the shared schedule for the week. All times are on a single Zoom that all sites join. Local Rally Room time is free for the rest.</p>
 </header>
 
-<article class="prose">
+<article class="prose prose-wide">
 
   <aside class="facts" style="margin-bottom:1.5rem;" aria-label="Schedule note">
     <p><strong>Draft.</strong> Times and sessions may change. Zoom links will be added here before the Rally.</p>
   </aside>
 
   <div class="table-wrap">
-    <table>
+    <table class="schedule">
       <thead>
         <tr>
           <th>Day</th>

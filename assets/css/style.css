@@ -471,6 +471,22 @@ table.sites td:first-child {
   min-width: 12rem;
 }
 
+/* Wide pages (e.g. multi-timezone schedule) use the full site width. */
+.prose.prose-wide {
+  max-width: none;
+}
+
+/* Schedule: keep day and time cells on one line; session text reads left. */
+table.schedule td:not(:last-child) {
+  white-space: nowrap;
+}
+
+table.schedule td:last-child,
+table.schedule th:last-child {
+  text-align: left;
+  min-width: 16rem;
+}
+
 code {
   font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   font-size: 0.9em;
