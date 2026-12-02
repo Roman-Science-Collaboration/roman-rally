@@ -15,6 +15,8 @@ application_open: true
 funding: "No registration fee and no travel support"
 logistics: "Each Rally Room host shares local details once sites are finalized"
 show_banner: true
+schedule_url: "/events/rally2026/schedule/"
+resources_url: "/events/rally2026/resources/"
 soc:
   - "RSC Board + site hosts"
 loc:
@@ -22,6 +24,11 @@ loc:
 ---
 
 The first Roman Rally focuses on commissioning data and the mission's first look at the sky. On the first morning people propose projects, form groups, and spend the rest of the week writing code, making plots, and comparing notes. The participant sign-up form is open.
+
+## Schedule and resources
+
+- [Draft schedule]({{ '/events/rally2026/schedule/' | relative_url }}): the week, Mon–Fri, with times in four time zones.
+- [Before the Rally: resources]({{ '/events/rally2026/resources/' | relative_url }}): accounts to set up, training, and useful links.
 
 ## Dates, place, and host
 

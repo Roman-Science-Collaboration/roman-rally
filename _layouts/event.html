@@ -57,6 +57,16 @@ layout: default
           {%- endif -%}
         </dd>
       </div>
+      {%- if page.schedule_url or page.resources_url %}
+      <div>
+        <dt>Schedule and resources</dt>
+        <dd>
+          {%- if page.schedule_url %}<a href="{{ page.schedule_url | relative_url }}">Draft schedule</a>{% endif -%}
+          {%- if page.schedule_url and page.resources_url %}<br>{% endif -%}
+          {%- if page.resources_url %}<a href="{{ page.resources_url | relative_url }}">Before the Rally: resources</a>{% endif -%}
+        </dd>
+      </div>
+      {%- endif %}
       <div>
         <dt>Funding</dt>
         <dd>{% include placeholder.html value=page.funding %}</dd>
