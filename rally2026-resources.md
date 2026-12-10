@@ -32,7 +32,7 @@ permalink: /events/rally2026/resources/
   <h3>Rally</h3>
   <ul>
     <li><a href="{{ '/' | relative_url }}">Roman Rally web page</a></li>
-    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSf58ZrtgG3NgW-a-mTfznz3kwFED3wPquC0bal8A7goWRt2cg/viewform">Participant sign-up form</a></li>
+    <li>Participant sign-up form (closed)</li>
     <li><a href="https://docs.google.com/document/d/1lvmvqGQSMQxFLc3cMeuStzUw30eOMjHTeHKyknd8W5s/edit?usp=sharing">Template email for invitations</a></li>
   </ul>
 

@@ -27,7 +27,7 @@ permalink: /participation/
   <p>A short orientation, brief check-ins, and maybe a few expert tutorials. The rest of the time is for working.</p>
 
   <h3>How do I apply?</h3>
-  <p>The <a href="https://docs.google.com/forms/d/1KZgV9BmCQiFieGkorWnvCNWMoyuz-FSELj9YmTKGAtw/viewform">participant sign-up form</a> is open. The deadline and the decision date will be posted on the <a href="{{ '/events/rally2026/' | relative_url }}">2026 Rally</a> page.</p>
+  <p>Sign-up for the 2026 Rally is closed. Future Rallies will be announced on the <a href="{{ '/events/' | relative_url }}">events page</a>.</p>
 
   <h3>How are people chosen?</h3>
   <p>If there are more applicants than seats, organizers mix skills, interests, and career stages, with attention to early-career astronomers. Written criteria will be posted on the event page.</p>

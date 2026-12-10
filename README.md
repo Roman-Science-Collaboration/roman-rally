@@ -47,7 +47,7 @@ Each meeting is one Markdown file in `_events/`. The home page and the events li
 8. Set `sort_date` to the first day, written `YYYY-MM-DD`, so the list sorts in time. Undated drafts can keep `9999-12-31`, which sorts last.
 9. Write the page under the second `---` line. Keep the practical list in the body in step with the header. Both are shown: the header feeds the sidebar and the cards, and the body is the prose.
 10. Committee entries are one person per line: `"Name, Institution"`. Replace the `"**TBD**"` line rather than adding names under it.
-11. Leave `application_url` as `"**TBD**"` until you have a real `https://` link. A link is rendered as "Application form". If the form exists but is not open yet, set `application_open: false`. The sidebar then labels the link "Participant sign-up form" and shows "NOT YET OPEN".
+11. Leave `application_url` as `"**TBD**"` until you have a real `https://` link. A link is rendered as "Application form". If the form exists but is not open yet, set `application_open: false`. The sidebar then labels the link "Participant sign-up form" and shows "NOT YET OPEN". When sign-up ends, set `application_closed: true`; the sidebar drops the link and shows "CLOSED".
 12. Choose **Commit changes → Create a new branch**, then open a pull request.
 
 `_events/TEMPLATE.md` itself stays unpublished. Do not turn it into a real event. Copy it.
