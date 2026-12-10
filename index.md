@@ -43,7 +43,7 @@ description: Hackathon focused on commissioning and first-look data from NASA's 
     </div>
     <div>
       <dt>Host</dt>
-      <dd><a href="https://docs.google.com/forms/d/1ovYDq2ZmVzcV_1i-PXOV6LtKhW3Cnx8XK-7muMQbAiA/viewform">Host form</a>, responses due Nov 20. <a href="{{ '/handbook/#what-it-means-to-host-a-rally-room' | relative_url }}">What it means to host a Rally Room</a>.</dd>
+      <dd>Host sign-up is closed. <a href="{{ '/handbook/#what-it-means-to-host-a-rally-room' | relative_url }}">What it means to host a Rally Room</a>.</dd>
     </div>
   </dl>
 </section>
@@ -52,7 +52,7 @@ description: Hackathon focused on commissioning and first-look data from NASA's 
 {% assign upcoming = site.events | where: "status", "upcoming" | sort: "sort_date" %}
 {% if upcoming.size == 0 %}
   <div class="empty">
-    <p>The next Rally is <strong>Dec 14-18, 2026</strong>, online and at in-person Rally Rooms. <a href="https://docs.google.com/forms/d/1ovYDq2ZmVzcV_1i-PXOV6LtKhW3Cnx8XK-7muMQbAiA/viewform">Host your own</a>.</p>
+    <p>The next Rally is <strong>Dec 14-18, 2026</strong>, online and at in-person Rally Rooms.</p>
   </div>
 {% else %}
   {% for event in upcoming %}
