@@ -71,7 +71,7 @@ The following sites have signed up to host a Rally Room. Details for each room (
     <tr><td>Dan Huber<br>David Rubin</td><td>University of Hawaii</td><td>Honolulu, HI</td><td>IfA Manoa Library (C-108)</td><td>30</td></tr>
     <tr><td>Mingyang Zhuang<br>Yue Shen</td><td>University of Illinois Urbana-Champaign</td><td>Urbana, IL</td><td>Kaler Classroom, Astronomy Building</td><td>25</td></tr>
     <tr><td>Tathagata Pal<br>Charlie Mpetha<br>Isak G. Wold<br>Rosalia D. O'Brien</td><td>University of Maryland</td><td>College Park, MD</td><td>University of Maryland (TBD)</td><td>20</td></tr>
-    <tr><td>Aimee Schechter</td><td>University of Minnesota</td><td>Minneapolis, MN</td><td>Tate Hall, Rm 201/301</td><td>45</td></tr>
+    <tr><td>Aimee Schechter</td><td>University of Minnesota</td><td>Minneapolis, MN</td><td>Tate Hall, Rm 401-20 (Mon–Thu); PAN 120 (Fri)</td><td>45</td></tr>
     <tr><td>Robyn Sanderson<br>Mike Jarvis<br>Adrien Thob<br>Cole Meldorf</td><td>University of Pennsylvania</td><td>Philadelphia, PA</td><td>David Rittenhouse Labs, 4N9/4N11</td><td>20</td></tr>
     <tr><td>Tansu Daylan<br>Bryce Wedig<br>Aysu Ece Saricaoglu<br>Zifan Lin</td><td>Washington University</td><td>St. Louis, MO</td><td>WashU Danforth campus (TBD)</td><td>150</td></tr>
   </tbody>
